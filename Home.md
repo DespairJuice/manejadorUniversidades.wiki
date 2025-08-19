@@ -1,8 +1,7 @@
 Proyecto Arquitectura de Sistemas, Universidades - Profesores
 
-Integrantes,
-
-|Juan José N.|rol|
+|Integrantes|Rol|
 |-|-|
+|Juan José Nieto|Desarrollador|
 
 Este proyecto se realizó en las primeras semanas de clase.
